@@ -1,0 +1,3 @@
+# QEMU configure temporary artifacts
+config.log
+config-temp/
